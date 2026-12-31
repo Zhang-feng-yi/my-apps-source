@@ -1,0 +1,322 @@
+{
+  "name": "木易常用工具源",
+  "identifier": "com.muyi.myapps.source",
+  "subtitle": "木易已装工具的官方最新版合集",
+  "description": "收录木易手机上已装的自签工具官方最新版，全部来自官方仓库 Release 或官方网站直链，bundleId 与版本已从 IPA 的 Info.plist 核实。加到签名工具后有更新会直接提示，点更新即可，不用自己下 IPA 导入。",
+  "iconURL": "https://github.com/LiveContainer.png",
+  "website": "https://github.com/LiveContainer/LiveContainer",
+  "tintColor": "#3949AB",
+  "featuredApps": [
+    "com.yoroin.globalrefresh",
+    "com.zeroxjf.ios-cyanide1",
+    "com.huami.facet",
+    "com.kdt.livecontainer",
+    "com.sociart.fpsync",
+    "com.huami.wclab",
+    "com.linkpass888.airbeep",
+    "cz.kolbi.wqfiles",
+    "app.local.iPadn",
+    "com.tigisoftware.Filza",
+    "com.romashkatea.Fluidity",
+    "com.sociart.penumbra"
+  ],
+  "apps": [
+    {
+      "name": "全局高刷",
+      "bundleIdentifier": "com.yoroin.globalrefresh",
+      "developerName": "Yoroin",
+      "subtitle": "画中画全局高刷 120Hz",
+      "localizedDescription": "用画中画小窗让全系统保持高刷新率的工具，官方标准版（另有带小组件版，本源收标准版）。",
+      "iconURL": "https://github.com/Yoroin.png",
+      "tintColor": "#1E88E5",
+      "screenshotURLs": [],
+      "version": "1.1.3",
+      "versionDate": "2026-12-30T18:14:01Z",
+      "versionDescription": "官方最新版 1.1.3。",
+      "downloadURL": "https://github.com/Yoroin/GlobalRefresh-PiP/releases/download/v1.1.3/GlobalRefresh_1.1.3_2026123106_standard.ipa",
+      "size": 8216036,
+      "versions": [
+        {
+          "version": "1.1.3",
+          "date": "2026-12-30T18:14:01Z",
+          "localizedDescription": "官方最新版 1.1.3。",
+          "downloadURL": "https://github.com/Yoroin/GlobalRefresh-PiP/releases/download/v1.1.3/GlobalRefresh_1.1.3_2026123106_standard.ipa",
+          "size": 8216036
+        }
+      ]
+    },
+    {
+      "name": "Cyanide Terminus",
+      "bundleIdentifier": "com.zeroxjf.ios-cyanide1",
+      "developerName": "kolbicz",
+      "subtitle": "iOS 27 插件运行器（Beta）",
+      "localizedDescription": "iOS 27 上的内核漏洞插件运行器，状态栏网速、三应用限制等工具都在里面。官方仍是 Beta，更新很频繁；部分跨进程/文件类工具在 iOS 27 上还没适配好。",
+      "iconURL": "https://github.com/kolbicz.png",
+      "tintColor": "#00ACC1",
+      "screenshotURLs": [],
+      "version": "2.0.11",
+      "versionDate": "2026-12-30T23:16:41Z",
+      "versionDescription": "Beta 9，版本 2.0.11。",
+      "downloadURL": "https://github.com/kolbicz/Cyanide-terminus/releases/download/beta-9/Cyanide-2.0.11-beta9.ipa",
+      "size": 8316444,
+      "versions": [
+        {
+          "version": "2.0.11",
+          "date": "2026-12-30T23:16:41Z",
+          "localizedDescription": "Beta 9，版本 2.0.11。",
+          "downloadURL": "https://github.com/kolbicz/Cyanide-terminus/releases/download/beta-9/Cyanide-2.0.11-beta9.ipa",
+          "size": 8316444
+        }
+      ]
+    },
+    {
+      "name": "Facet",
+      "bundleIdentifier": "com.huami.facet",
+      "developerName": "huami1314",
+      "subtitle": "钱包卡面与系统美化",
+      "localizedDescription": "iOS 钱包卡面、状态栏与系统美化工具，支持 iOS 26.0–27.4 beta。",
+      "iconURL": "https://github.com/huami1314.png",
+      "tintColor": "#8E24AA",
+      "screenshotURLs": [],
+      "version": "0.4.9",
+      "versionDate": "2026-12-31T03:08:20Z",
+      "versionDescription": "官方最新版 0.4.9。",
+      "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.9/Facet_0.4.9.ipa",
+      "size": 4244297,
+      "versions": [
+        {
+          "version": "0.4.9",
+          "date": "2026-12-31T03:08:20Z",
+          "localizedDescription": "官方最新版 0.4.9。",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.9/Facet_0.4.9.ipa",
+          "size": 4244297
+        }
+      ]
+    },
+    {
+      "name": "LiveContainer",
+      "bundleIdentifier": "com.kdt.livecontainer",
+      "developerName": "LiveContainer",
+      "subtitle": "容器里装无限个 App",
+      "localizedDescription": "在一个容器里运行多个自签 App，不占免费 Apple ID 的 3 个名额。本源收最新正式版 3.8.0；你现在装的是 nightly 每日构建（2026-12-27），nightly 更新更快但不如正式版稳，源里正式版版本号比 nightly 显示的低，签名工具可能不提示更新，想跟 nightly 需手动下。",
+      "iconURL": "https://github.com/LiveContainer.png",
+      "tintColor": "#3949AB",
+      "screenshotURLs": [],
+      "version": "3.8.0",
+      "versionDate": "2026-07-17T07:44:20Z",
+      "versionDescription": "最新正式版 3.8.0。",
+      "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/3.8.0/LiveContainer.ipa",
+      "size": 4707271,
+      "versions": [
+        {
+          "version": "3.8.0",
+          "date": "2026-07-17T07:44:20Z",
+          "localizedDescription": "最新正式版 3.8.0。",
+          "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/3.8.0/LiveContainer.ipa",
+          "size": 4707271
+        }
+      ]
+    },
+    {
+      "name": "3uFPSync-iOS",
+      "bundleIdentifier": "com.sociart.fpsync",
+      "developerName": "soci-art",
+      "subtitle": "爱思加密包安装工具",
+      "localizedDescription": "安装爱思助手加密 IPA 的工具，需要复合配对文件直连，免 VPN。",
+      "iconURL": "https://github.com/soci-art.png",
+      "tintColor": "#FB8C00",
+      "screenshotURLs": [],
+      "version": "1.1.0",
+      "versionDate": "2026-12-30T15:48:22Z",
+      "versionDescription": "官方最新版 1.1.0。",
+      "downloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.1.0/3uFPSync-iOS-1.1.0-unsigned.ipa",
+      "size": 9889565,
+      "versions": [
+        {
+          "version": "1.1.0",
+          "date": "2026-12-30T15:48:22Z",
+          "localizedDescription": "官方最新版 1.1.0。",
+          "downloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.1.0/3uFPSync-iOS-1.1.0-unsigned.ipa",
+          "size": 9889565
+        }
+      ]
+    },
+    {
+      "name": "WCLab",
+      "bundleIdentifier": "com.huami.wclab",
+      "developerName": "huami1314",
+      "subtitle": "微信实验室：开关微信灰度功能",
+      "localizedDescription": "在 iPhone 上开关微信灰度实验（液态玻璃、双击未读等），不注入、不重签微信、不越狱，改的是微信本地实验缓存。写入前先彻底退出微信。",
+      "iconURL": "https://github.com/huami1314.png",
+      "tintColor": "#43A047",
+      "screenshotURLs": [],
+      "version": "2.0.5",
+      "versionDate": "2026-12-16T08:43:20Z",
+      "versionDescription": "官方最新版 2.0.5（侧载版 IPA）。",
+      "downloadURL": "https://github.com/huami1314/WCLab/releases/download/v2.0.5/WCLab_2.0.5.ipa",
+      "size": 1152643,
+      "versions": [
+        {
+          "version": "2.0.5",
+          "date": "2026-12-16T08:43:20Z",
+          "localizedDescription": "官方最新版 2.0.5（侧载版 IPA）。",
+          "downloadURL": "https://github.com/huami1314/WCLab/releases/download/v2.0.5/WCLab_2.0.5.ipa",
+          "size": 1152643
+        }
+      ]
+    },
+    {
+      "name": "AirBeep",
+      "bundleIdentifier": "com.linkpass888.airbeep",
+      "developerName": "LinkPass888",
+      "subtitle": "隔空投送/蓝牙小工具",
+      "localizedDescription": "LinkPass888 的 iOS 工具，需 iOS 26.0 以上。",
+      "iconURL": "https://github.com/LinkPass888.png",
+      "tintColor": "#00BFA5",
+      "screenshotURLs": [],
+      "version": "3.0.8",
+      "versionDate": "2026-12-15T01:38:34Z",
+      "versionDescription": "官方最新版 3.0.8。",
+      "downloadURL": "https://github.com/LinkPass888/AirBeep/releases/download/v3.0.8/airbeep-v3.0.8-unsigned.ipa",
+      "size": 255858,
+      "versions": [
+        {
+          "version": "3.0.8",
+          "date": "2026-12-15T01:38:34Z",
+          "localizedDescription": "官方最新版 3.0.8。",
+          "downloadURL": "https://github.com/LinkPass888/AirBeep/releases/download/v3.0.8/airbeep-v3.0.8-unsigned.ipa",
+          "size": 255858
+        }
+      ]
+    },
+    {
+      "name": "WQ Files",
+      "bundleIdentifier": "cz.kolbi.wqfiles",
+      "developerName": "kolbicz",
+      "subtitle": "全盘文件管理器",
+      "localizedDescription": "利用 worse_query 访问全盘文件的文件管理器，和 Cyanide 同作者。",
+      "iconURL": "https://github.com/kolbicz.png",
+      "tintColor": "#5E35B1",
+      "screenshotURLs": [],
+      "version": "0.9.95",
+      "versionDate": "2026-12-28T20:18:21Z",
+      "versionDescription": "官方最新版 0.9.95。",
+      "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.95/WQFiles.ipa",
+      "size": 4448155,
+      "versions": [
+        {
+          "version": "0.9.95",
+          "date": "2026-12-28T20:18:21Z",
+          "localizedDescription": "官方最新版 0.9.95。",
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.95/WQFiles.ipa",
+          "size": 4448155
+        }
+      ]
+    },
+    {
+      "name": "iPadn",
+      "bundleIdentifier": "app.local.iPadn",
+      "developerName": "mengangs",
+      "subtitle": "让 iPhone 用上 iPad 界面",
+      "localizedDescription": "把 iPhone 界面改成 iPad 样式的工具。签名时建议用小号 Apple ID。",
+      "iconURL": "https://github.com/mengangs.png",
+      "tintColor": "#757575",
+      "screenshotURLs": [],
+      "version": "2.3.5",
+      "versionDate": "2026-11-23T15:22:43Z",
+      "versionDescription": "官方最新版 2.3.5（完整版，另有 lite 版）。",
+      "downloadURL": "https://github.com/mengangs/ipadn/releases/download/v2.3.5/iPadn-2.3.5-unsigned.ipa",
+      "size": 50052300,
+      "versions": [
+        {
+          "version": "2.3.5",
+          "date": "2026-11-23T15:22:43Z",
+          "localizedDescription": "官方最新版 2.3.5（完整版，另有 lite 版）。",
+          "downloadURL": "https://github.com/mengangs/ipadn/releases/download/v2.3.5/iPadn-2.3.5-unsigned.ipa",
+          "size": 50052300
+        }
+      ]
+    },
+    {
+      "name": "Filza",
+      "bundleIdentifier": "com.tigisoftware.Filza",
+      "developerName": "TIGI Software",
+      "subtitle": "老牌全盘文件管理器",
+      "localizedDescription": "Tigisoftware 官方 IPA 直链，5.0.1 beta（build 8），官方标注为 TrollStore 版；自签重签后能装，但全盘权限取决于签名保留的 entitlements。更新前建议备份 Filza 设置。",
+      "iconURL": "https://www.tigisoftware.com/favicon.ico",
+      "tintColor": "#546E7A",
+      "screenshotURLs": [],
+      "version": "5.0.1",
+      "versionDate": "2026-12-24T00:00:00Z",
+      "versionDescription": "官方 5.0.1 beta build 8。",
+      "downloadURL": "https://tigisoftware.com/download/Filza_5.0.1_b8.ipa",
+      "size": 20709945,
+      "versions": [
+        {
+          "version": "5.0.1",
+          "date": "2026-12-24T00:00:00Z",
+          "localizedDescription": "官方 5.0.1 beta build 8。",
+          "downloadURL": "https://tigisoftware.com/download/Filza_5.0.1_b8.ipa",
+          "size": 20709945
+        }
+      ]
+    },
+    {
+      "name": "Fluidity",
+      "bundleIdentifier": "com.romashkatea.Fluidity",
+      "developerName": "RomashkaTea",
+      "subtitle": "改 App 开关动画速度",
+      "localizedDescription": "用内核漏洞改 App 打开/关闭动画速度的工具，官方英文版。注意：你装的是中文改版，官方版机型/系统支持以官方仓库为准，未必支持你的 iPhone 17 Pro Max + iOS 27.0.1，点 Apply 前先核对官方支持列表，有崩溃/重启风险。",
+      "iconURL": "https://github.com/RomashkaTea.png",
+      "tintColor": "#26A69A",
+      "screenshotURLs": [],
+      "version": "1.1",
+      "versionDate": "2026-12-28T23:35:25Z",
+      "versionDescription": "官方最新版 1.1。",
+      "downloadURL": "https://github.com/RomashkaTea/Fluidity/releases/download/v1.1/Fluidity-1.1-unsigned.ipa",
+      "size": 2258353,
+      "versions": [
+        {
+          "version": "1.1",
+          "date": "2026-12-28T23:35:25Z",
+          "localizedDescription": "官方最新版 1.1。",
+          "downloadURL": "https://github.com/RomashkaTea/Fluidity/releases/download/v1.1/Fluidity-1.1-unsigned.ipa",
+          "size": 2258353
+        }
+      ]
+    },
+    {
+      "name": "Penumbra",
+      "bundleIdentifier": "com.sociart.penumbra",
+      "developerName": "TararaDotJoshua",
+      "subtitle": "iOS 27 半越狱工具箱",
+      "localizedDescription": "iOS 27.0–27.2.1 的半越狱：Terminus 内核读写 + Cyanide 插件层。官方现在有现成 IPA 了，不用再自己用 Mac 编译。实验性质，可能崩溃或重启，先备份。",
+      "iconURL": "https://github.com/TararaDotJoshua.png",
+      "tintColor": "#6A1B9A",
+      "screenshotURLs": [],
+      "version": "2.0.11",
+      "versionDate": "2026-12-30T20:48:18Z",
+      "versionDescription": "官方最新版 2.0.11。",
+      "downloadURL": "https://github.com/TararaDotJoshua/penumbra/releases/download/v2.0.11/Penumbra-2.0.11.ipa",
+      "size": 5086809,
+      "versions": [
+        {
+          "version": "2.0.11",
+          "date": "2026-12-30T20:48:18Z",
+          "localizedDescription": "官方最新版 2.0.11。",
+          "downloadURL": "https://github.com/TararaDotJoshua/penumbra/releases/download/v2.0.11/Penumbra-2.0.11.ipa",
+          "size": 5086809
+        }
+      ]
+    }
+  ],
+  "news": [
+    {
+      "title": "木易常用工具源已建好",
+      "identifier": "com.muyi.myapps.news.20261231",
+      "caption": "共 12 个 App，均为官方最新版；抖音改版与全局字体（无官方仓库）未收录。",
+      "date": "2026-12-31T03:20:00Z",
+      "tintColor": "#3949AB"
+    }
+  ]
+}
